@@ -10,4 +10,16 @@
   "remark" : "demo",
   "createdAt" : "2026-04-20T11:29:52.879242200Z",
   "updatedAt" : "2026-04-20T11:29:52.879242200Z"
+}, {
+  "id" : "19870a68-f420-42c5-9a70-2691af713b0c",
+  "name" : "1",
+  "category" : "CPU",
+  "brand" : null,
+  "model" : "1",
+  "price" : 131,
+  "stock" : 1,
+  "location" : null,
+  "remark" : null,
+  "createdAt" : "2026-04-20T11:47:02.003688700Z",
+  "updatedAt" : "2026-04-20T11:47:02.003688700Z"
 } ]
