@@ -4,6 +4,7 @@ server:
 app:
   storage:
     file: data/parts.json
+    transaction-file: data/transactions.json
 
 spring:
   jackson:
