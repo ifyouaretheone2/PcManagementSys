@@ -40,12 +40,12 @@ public class PartController {
   }
 
   @PutMapping("/{id}")
-  public Part update(@PathVariable String id, @Valid @RequestBody PartUpsertRequest req) {
+  public Part update(@PathVariable(name = "id") String id, @Valid @RequestBody PartUpsertRequest req) {
     return service.update(id, req);
   }
 
   @DeleteMapping("/{id}")
-  public void delete(@PathVariable String id) {
+  public void delete(@PathVariable(name = "id") String id) {
     service.delete(id);
   }
 }
