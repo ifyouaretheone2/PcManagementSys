@@ -1,0 +1,13 @@
+[ {
+  "id" : "27aa1c61-a56e-4667-aa20-3db2e42e27d3",
+  "name" : "?????",
+  "category" : "??",
+  "brand" : "Kingston",
+  "model" : "DDR5-6000",
+  "price" : 399.99,
+  "stock" : 10,
+  "location" : "A1",
+  "remark" : "demo",
+  "createdAt" : "2026-04-20T11:29:52.879242200Z",
+  "updatedAt" : "2026-04-20T11:29:52.879242200Z"
+} ]

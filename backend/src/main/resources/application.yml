@@ -1,0 +1,12 @@
+server:
+  port: 8080
+
+app:
+  storage:
+    file: data/parts.json
+
+spring:
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+

@@ -1,0 +1,12 @@
+package com.wodima.parts;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class PartsManagerApplication {
+  public static void main(String[] args) {
+    SpringApplication.run(PartsManagerApplication.class, args);
+  }
+}
+
